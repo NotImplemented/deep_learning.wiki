@@ -2,5 +2,5 @@ Welcome to the DeepLearning wiki!
 
 ![](https://github.com/NotImplemented/DeepLearning/blob/master/nn-2-256.png)
 
-3-Layer NN, hidden layer size: 256, learning rate: 0.001, batch size: 64
+2-layer NN, 256 hidden units, mean square error, learning rate = 0.001, batch size = 64
 
